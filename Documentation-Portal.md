@@ -6,4 +6,5 @@ First off, there are two main programs on the robot, the program in slot 3 (name
 
 If you plan to use tracking&intake, the documentation link is here: [tracking&intake](https://github.com/DireChicken200/AI_Robotics/wiki/Documentation:-tracking&intake)
 
-If you plan to use patrol&tracking, the documentation link is here:
+If you plan to use patrol&tracking, the documentation link is here: [patrol&tracking]
+(https://github.com/DireChicken200/AI_Robotics/wiki/Documentation:-patrol&tracking)

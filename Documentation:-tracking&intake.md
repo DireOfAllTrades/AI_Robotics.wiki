@@ -17,4 +17,5 @@ To run this software, please follow these steps:
 4.) Back up! The robot will default to a spinning task if it cannot see a ball within range
 
 5.) Place a ball within the robots FOV, and watch as the robot will try to collect the ball!
-    a.) If the robot is failing to detect the ball, the lighting may be too low for the robot in that area. Try moving to a better lit area
+    
+-> a.) If the robot is failing to detect the ball, the lighting may be too low for the robot in that area. Try moving to a better lit area

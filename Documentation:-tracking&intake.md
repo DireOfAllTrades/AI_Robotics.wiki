@@ -10,6 +10,8 @@ To run this software, please follow these steps:
    
 -> c.) Ensure the FLIR camera and the INTEL camera are plugged into the Jetson by their respective cables
 
+-> d.) Ensure the green USB key is plugged into a slot on the Jetson
+
 2.) Turn on the brain. If the brain is not turning on, ensure the battery is attached and plugged in.
 
 3.) Select the file named "tracking&intake" in the third programming slot on the brain interface

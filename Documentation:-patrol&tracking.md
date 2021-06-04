@@ -10,7 +10,9 @@ To run this software, please follow these steps:
 
 -> c.) Ensure the FLIR camera and the INTEL camera are plugged into the Jetson by their respective cables.
 
--> d.) Ensure the field has its GPS tape set up (otherwise the robot will run into a wall).
+-> d.) Ensure the green USB key is plugged into a slot on the Jetson
+
+-> e.) Ensure the field has its GPS tape set up (otherwise the robot will run into a wall).
 
 2.) Turn on the brain. If the brain is not turning on, ensure the battery is attached and plugged in.
 
